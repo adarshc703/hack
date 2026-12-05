@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>hack — GitHub Repository</title>
+  <style>
+    :root {
+      --background: #0d1117;
+      --surface: #161b22;
+      --border: #30363d;
+      --text: #f0f6fc;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --accent-soft: rgba(88, 166, 255, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top right, rgba(88, 166, 255, 0.12), transparent 28rem),
+        var(--background);
+    }
+
+    main {
+      width: min(960px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 72px 0;
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 34px;
+      height: 2px;
+      background: var(--accent);
+    }
+
+    h1 {
+      margin: 18px 0 12px;
+      font-size: clamp(64px, 12vw, 112px);
+      line-height: 0.9;
+      letter-spacing: -0.07em;
+    }
+
+    .subtitle {
+      max-width: 620px;
+      margin: 28px 0 40px;
+      color: var(--muted);
+      font-size: clamp(18px, 3vw, 24px);
+      line-height: 1.5;
+    }
+
+    .card {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: rgba(22, 27, 34, 0.84);
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.24);
+      overflow: hidden;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .repo-name {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-weight: 650;
+    }
+
+    .repo-name svg {
+      width: 18px;
+      height: 18px;
+      fill: var(--muted);
+    }
+
+    .badge {
+      padding: 5px 9px;
+      border: 1px solid rgba(63, 185, 80, 0.4);
+      border-radius: 999px;
+      color: #7ee787;
+      background: rgba(46, 160, 67, 0.12);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .card-body {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .stat {
+      min-height: 120px;
+      padding: 24px;
+    }
+
+    .stat + .stat {
+      border-left: 1px solid var(--border);
+    }
+
+    .stat-label {
+      color: var(--muted);
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .stat-value {
+      display: block;
+      margin-top: 12px;
+      font-size: 24px;
+      font-weight: 700;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 0 16px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      background: var(--surface);
+      text-decoration: none;
+      font-weight: 650;
+      transition: 160ms ease;
+    }
+
+    .button.primary {
+      border-color: transparent;
+      color: #051d33;
+      background: var(--accent);
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+
+    @media (max-width: 640px) {
+      main {
+        width: min(100% - 28px, 960px);
+        padding: 48px 0;
+      }
+
+      .card-body {
+        grid-template-columns: 1fr;
+      }
+
+      .stat + .stat {
+        border-left: 0;
+        border-top: 1px solid var(--border);
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">GitHub Repository</div>
+    <h1>hack</h1>
+    <p class="subtitle">
+      A public repository by adarshc703. This repository is currently minimal,
+      with an initial commit and a README containing the project name.
+    </p>
+
+    <section class="card" aria-label="Repository information">
+      <header class="card-header">
+        <div class="repo-name">
+          <svg viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M2 2.5A1.5 1.5 0 0 1 3.5 1h9A1.5 1.5 0 0 1 14 2.5v11A1.5 1.5 0 0 1 12.5 15h-9A1.5 1.5 0 0 1 2 13.5v-11Zm1.5-.5a.5.5 0 0 0-.5.5v11a.5.5 0 0 0 .5.5h9a.5.5 0 0 0 .5-.5v-11a.5.5 0 0 0-.5-.5h-9Z"/>
+          </svg>
+          adarshc703/hack
+        </div>
+        <span class="badge">Public</span>
+      </header>
+
+      <div class="card-body">
+        <div class="stat">
+          <span class="stat-label">Created</span>
+          <span class="stat-value">Aug 23, 2025</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Default branch</span>
+          <span class="stat-value">main</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Primary language</span>
+          <span class="stat-value">Not specified</span>
+        </div>
+      </div>
+    </section>
+
+    <nav class="actions" aria-label="Repository actions">
+      <a class="button primary" href="https://github.com/adarshc703/hack">
+        View repository
+      </a>
+      <a class="button" href="https://github.com/adarshc703/hack/tree/main">
+        Browse files
+      </a>
+    </nav>
+  </main>
+</body>
+</html>
